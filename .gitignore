@@ -1,0 +1,61 @@
+# Virtual environments
+.venv/
+.venv-*/
+*.key
+.streamlit/credentials.toml
+venv/
+env/
+
+# Python caches and build artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.ipynb_checkpoints/
+*.egg-info/
+build/
+dist/
+.coverage
+coverage.xml
+htmlcov/
+test-results.xml
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.pfx
+.netrc
+credentials.json
+secrets.toml
+.streamlit/secrets.toml
+.streamlit/*.db
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.log
+~$*
+.shots/
+_shots_v2/
+_probe*
+_ui_check.py
+_ui_flow_check.py
+_edge_check.py
+_explore_v2.py
+_v2_*.py
+_bench*.py
+
+# IDE and OS files
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
