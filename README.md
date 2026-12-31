@@ -1,9 +1,10 @@
 # BayesBench
 
 [![Tests](https://github.com/Dharti-Raval/BayesBench/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/Dharti-Raval/BayesBench/actions/workflows/tests.yml)
-[Release 3.0.0](https://github.com/Dharti-Raval/BayesBench/releases/tag/v3.0.0) | [Methods](METHODS.md) | [Screenshots](screenshots/README.md) | [MIT license](LICENSE)
 
-BayesBench is a local Streamlit application for Bayesian A/B and multi-variant conversion experiments.
+**[Live Demo](https://bayesbench.onrender.com/)** | [Release 3.0.0](https://github.com/Dharti-Raval/BayesBench/releases/tag/v3.0.0) | [Methods](METHODS.md) | [Screenshots](screenshots/README.md) | [MIT license](LICENSE)
+
+BayesBench is a Streamlit application for Bayesian A/B and multi-variant conversion experiments.
 It answers three different questions. Which variant is likely to convert better?
 Is the difference large enough to matter? How much could a better-informed
 decision be worth?
@@ -12,6 +13,9 @@ The default experiment compares 140 conversions in 1,250 visits with 185 in
 1,230. The A/B rule selects B at the default settings. Try raising A to 230
 conversions, changing the equivalence margin or adding a third arm in the
 independent comparison workspace.
+
+The free demo may take a minute to wake up after inactivity. Use sample data
+in the public app and run BayesBench locally for sensitive experiments.
 
 ## Run locally
 
